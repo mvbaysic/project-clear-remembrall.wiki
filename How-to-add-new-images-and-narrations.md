@@ -1,5 +1,3 @@
-Welcome to the project-clear-remembrall wiki!
-
 To add new images, follow these steps:
 1. Rename chosen image to the generic title following the format "Image##" where ## is a 2 digit number that matches it's place in the sequence of all the photos found in the GitHub repository. For example, the last image in the collection during the game's first release was 25. It's filename was "Image25".
 1. Go to the GitHub repository and navigate to the "Tile Img" folder in "Images"
